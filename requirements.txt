@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+Jinja2
+python-dotenv
+langchain-google-genai
+langchain
+langchain_community
+pdfplumber
+pytesseract
+Pillow
+pandas
+faiss-cpu
+sentence-transformers
+tiktoken
+python-multipart
+websockets
